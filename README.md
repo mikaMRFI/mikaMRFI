@@ -1,5 +1,4 @@
 ## Salut, moi c'est Mickael 👋
-Administrateur systèmes et réseaux | DevOps
+Administrateur systèmes et réseaux orienté DevOps. J'administre et j'automatise des infrastructures, et je développe actuellement mes compétences en Git et en Go.
 
-- J'apprends : Git, Go
-- Mes projets : formation-golang, projet-Server
+**Mes projets :** formation-golang, projet-Server
